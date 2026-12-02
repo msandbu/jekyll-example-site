@@ -1,0 +1,7 @@
+main:
+  - title: "Posts"
+    url: /posts/
+  - title: "About"
+    url: /about/
+  - title: "Hugo Demo"
+    url: https://msandbu.github.io/hugo-example-site/

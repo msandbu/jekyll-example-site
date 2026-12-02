@@ -1,16 +1,46 @@
-title: Jekyll Example Site
-description: A minimal static website built with Jekyll and deployed natively to GitHub Pages.
-author: Marius Sandbu
+title: "Jekyll Example Site"
+subtitle: "Powered by Minimal Mistakes on GitHub Pages"
+name: "Marius Sandbu"
+description: "An example static website built with Jekyll (Minimal Mistakes theme) and deployed natively to GitHub Pages."
 baseurl: "/jekyll-example-site"
 url: "https://msandbu.github.io"
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "air"
 
 markdown: kramdown
 permalink: /posts/:title/
 
-nav:
-  - name: Home
-    url: /
-  - name: Posts
-    url: /posts/
-  - name: About
-    url: /about/
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+
+author:
+  name: "Marius Sandbu"
+  bio: "Demo Jekyll site hosted natively on GitHub Pages with the Minimal Mistakes theme."
+  links:
+    - label: "GitHub Repo"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/msandbu/jekyll-example-site"
+    - label: "Hugo Demo"
+      icon: "fas fa-fw fa-link"
+      url: "https://msandbu.github.io/hugo-example-site/"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: false
+      related: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
