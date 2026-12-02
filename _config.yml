@@ -1,0 +1,16 @@
+title: Jekyll Example Site
+description: A minimal static website built with Jekyll and deployed natively to GitHub Pages.
+author: Marius Sandbu
+baseurl: "/jekyll-example-site"
+url: "https://msandbu.github.io"
+
+markdown: kramdown
+permalink: /posts/:title/
+
+nav:
+  - name: Home
+    url: /
+  - name: Posts
+    url: /posts/
+  - name: About
+    url: /about/

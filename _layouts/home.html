@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1>{{ page.title }}</h1>
+  <div class="hero-content">
+    {{ content }}
+  </div>
+</section>
+
+<section class="post-list">
+  <h2>Recent Posts</h2>
+  {% for post in site.posts limit:5 %}
+    {% assign words = post.content | number_of_words %}
+    {% assign minutes = words | divided_by: 200 | plus: 1 %}
+    <article class="post-card">
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="post-meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+        &middot; {{ minutes }} min read
+      </p>
+      <div class="post-summary">{{ post.excerpt }}</div>
+    </article>
+  {% endfor %}
+</section>
